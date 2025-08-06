@@ -4,10 +4,15 @@ A full-stack MERN application with TypeScript that creates an interactive video 
 
 ## 🚀 Live Demo
 
-- **Frontend + Backend**: 
+- **Frontend + Backend**: https://github.com/abhistorm/-Strictly-Typed-Video-Quiz-Player
 - **GitHub Repository**: This repository contains the complete source code
 
 ## 📋 Assignment Requirements
+<img width="1521" height="878" alt="image" src="https://github.com/user-attachments/assets/c597fc53-ce39-4d32-a77e-771b8862f899" />
+<img width="1158" height="871" alt="image" src="https://github.com/user-attachments/assets/4295c3aa-a95c-41d6-bc87-20ee1f25a8e3" />
+<img width="1063" height="897" alt="image" src="https://github.com/user-attachments/assets/d37dcc6f-429b-43c1-aaa3-f8b2c20c5e5f" />
+
+
 
 This project fulfills the **"Strictly Typed Video Quiz Player"** assignment with the following requirements:
 
